@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abastico</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section id="clienteForm">
+    <h3>Datos del cliente</h3>
+    <input type="text" id="clienteForm_inNombre" placeholder="Nombre del cliente"></input>
+   <br>
+   Producto 
+    <input type="text" id="clienteForm_inProducto" placeholder="1. Fruta, 2. Carne"></input>
+     <br>
+   Kilogramos
+    <input type="text" id="clienteForm_inCantidad" placeholder="cantidad kg"></input>
+    <button id="clienteForm_btProcesar">Procesar</button>
+  </section>
+  <section id="mainForm">
+    <h3>Factura</h3>
+    <div id="mainForm_salida"></div>
+  </section>
+  <script type="module">
+    import main from "./dist/main.js";
+    new main()
+  </script>
+</body>
+</html>
